@@ -1,0 +1,1 @@
+Fila do publicador (gerado por scripts/nuvem.py)
