@@ -115,7 +115,7 @@ def main():
         r = requests.get(a["url"], headers={**GH, "Accept": "application/octet-stream"}, timeout=600)
         r.raise_for_status()
         (destino / nome).write_bytes(r.content)
-    git("add", "-A"); git("commit", "-qm", f"Mídia temporária: {pasta.name}"); git("push", "-q")
+    git("add", f"midia/{pasta.name}"); git("commit", "-qm", f"Mídia temporária: {pasta.name}"); git("push", "-q")
     # push feito pelo bot pode não disparar o build do Pages: pede o build explicitamente
     requests.post(f"https://api.github.com/repos/{REPO}/pages/builds", headers=GH, timeout=60)
     for nome in nomes:

@@ -25,6 +25,7 @@ jobs:
         with:
           ref: fila
           path: fila
+      - run: echo "fila/" >> .git/info/exclude
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
