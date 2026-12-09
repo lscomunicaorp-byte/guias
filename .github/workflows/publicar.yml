@@ -1,0 +1,40 @@
+name: Publicador Instagram
+
+on:
+  schedule:
+    - cron: "2,17,32,47 * * * *"   # a cada 15 min (UTC); o script decide pelo horário de São Paulo
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicador
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: fila
+          path: fila
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Publicar o próximo post vencido
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
+          TZ: America/Sao_Paulo
+        run: |
+          git config --global user.name "publicador-bot"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python robo/agendador_nuvem.py
