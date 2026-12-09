@@ -1,2 +1,4 @@
 2026-12-09 18:00:30 publicando 108-filme-6cenas-v (agendado 09/12 16:00)
 2026-12-09 18:10:42 ERRO 108-filme-6cenas-v: mídia não ficou pública (reels.mp4)
+2026-12-09 18:12:03 publicando 108-filme-6cenas-v (agendado 09/12 16:00)
+2026-12-09 18:13:01 OK 108-filme-6cenas-v -> id 18055929413819333
