@@ -6,3 +6,5 @@
 2026-12-09 22:13:01 OK 056-real-3-sinais -> id 18033492032692204
 2026-12-09 22:13:31 publicando 109-app-tripe-do-caos-v (agendado 09/12 21:00)
 2026-12-09 22:14:48 OK 109-app-tripe-do-caos-v -> id 18195588394406238
+2026-12-10 08:01:07 publicando 110-voz-5-erros-narracao-v (agendado 10/12 08:00)
+2026-12-10 08:03:16 OK 110-voz-5-erros-narracao-v -> id 18043118984814645
