@@ -16,7 +16,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests
-      - name: Publicar o próximo post vencido
+      - name: Vigia contínuo (confere a fila a cada 3 min por ~5h40 e depois se reinicia)
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -39,4 +39,11 @@ jobs:
         run: |
           git config --global user.name "publicador-bot"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python robo/agendador_nuvem.py
+          fim=$((SECONDS + 20400))
+          while [ $SECONDS -lt $fim ]; do
+            git pull -q --rebase || true
+            git -C fila pull -q --rebase || true
+            python robo/agendador_nuvem.py || true
+            sleep 180
+          done
+          gh workflow run publicar.yml -R "$GITHUB_REPOSITORY"
