@@ -16,3 +16,5 @@
 2026-12-10 13:04:07 OK 011-prompt-5-movimentos -> id 18136171552875609
 2026-12-10 16:02:20 publicando 013-espelho-planilha-x-3d (agendado 10/12 16:00)
 2026-12-10 16:03:50 OK 013-espelho-planilha-x-3d -> id 18129742426937211
+2026-12-10 17:31:14 publicando 091-anuncio-funil (agendado 10/12 17:30)
+2026-12-10 17:32:50 OK 091-anuncio-funil -> id 18109418929992568
