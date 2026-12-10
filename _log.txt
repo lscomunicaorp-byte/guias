@@ -4,3 +4,5 @@
 2026-12-09 18:13:01 OK 108-filme-6cenas-v -> id 18055929413819333
 2026-12-09 22:10:58 publicando 056-real-3-sinais (agendado 09/12 19:00)
 2026-12-09 22:13:01 OK 056-real-3-sinais -> id 18033492032692204
+2026-12-09 22:13:31 publicando 109-app-tripe-do-caos-v (agendado 09/12 21:00)
+2026-12-09 22:14:48 OK 109-app-tripe-do-caos-v -> id 18195588394406238
