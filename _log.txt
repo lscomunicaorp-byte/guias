@@ -8,3 +8,5 @@
 2026-12-09 22:14:48 OK 109-app-tripe-do-caos-v -> id 18195588394406238
 2026-12-10 08:01:07 publicando 110-voz-5-erros-narracao-v (agendado 10/12 08:00)
 2026-12-10 08:03:16 OK 110-voz-5-erros-narracao-v -> id 18043118984814645
+2026-12-10 10:00:50 publicando 090-app-tela-a-tela (agendado 10/12 10:00)
+2026-12-10 10:03:08 OK 090-app-tela-a-tela -> id 17879390151638423
