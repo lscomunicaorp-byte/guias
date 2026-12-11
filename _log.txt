@@ -26,3 +26,5 @@
 2026-12-11 08:02:34 OK 015-anuncio-lead-barato -> id 18138064990668969
 2026-12-11 10:00:26 publicando 092-voz-onda (agendado 11/12 10:00)
 2026-12-11 10:02:36 OK 092-voz-onda -> id 18102713564087990
+2026-12-11 11:02:53 publicando 014-voz-locutor-x-ia (agendado 11/12 11:00)
+2026-12-11 11:04:10 OK 014-voz-locutor-x-ia -> id 18084479453726073
