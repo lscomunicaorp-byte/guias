@@ -24,3 +24,5 @@
 2026-12-10 21:04:10 OK 059-filme-checklist-material -> id 18045542282841248
 2026-12-11 08:01:00 publicando 015-anuncio-lead-barato (agendado 11/12 08:00)
 2026-12-11 08:02:34 OK 015-anuncio-lead-barato -> id 18138064990668969
+2026-12-11 10:00:26 publicando 092-voz-onda (agendado 11/12 10:00)
+2026-12-11 10:02:36 OK 092-voz-onda -> id 18102713564087990
