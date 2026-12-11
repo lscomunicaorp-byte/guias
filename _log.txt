@@ -30,3 +30,5 @@
 2026-12-11 11:04:10 OK 014-voz-locutor-x-ia -> id 18084479453726073
 2026-12-11 13:01:39 publicando 111-prompt-abertura-v (agendado 11/12 13:00)
 2026-12-11 13:03:01 OK 111-prompt-abertura-v -> id 18391622143230847
+2026-12-11 16:01:14 publicando 062-capta-aceita-corretor (agendado 11/12 16:00)
+2026-12-11 16:02:54 OK 062-capta-aceita-corretor -> id 17959326621032765
