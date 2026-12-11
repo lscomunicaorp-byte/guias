@@ -22,3 +22,5 @@
 2026-12-10 19:02:18 OK 012-app-captador-na-rua -> id 17918096148484528
 2026-12-10 21:02:43 publicando 059-filme-checklist-material (agendado 10/12 21:00)
 2026-12-10 21:04:10 OK 059-filme-checklist-material -> id 18045542282841248
+2026-12-11 08:01:00 publicando 015-anuncio-lead-barato (agendado 11/12 08:00)
+2026-12-11 08:02:34 OK 015-anuncio-lead-barato -> id 18138064990668969
