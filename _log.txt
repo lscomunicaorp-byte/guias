@@ -44,3 +44,5 @@
 2026-12-12 11:03:37 OK 063-quero-3-perguntas-call -> id 18112162214213993
 2026-12-12 13:01:07 publicando 019-app-painel-financeiro (agendado 12/12 13:00)
 2026-12-12 13:02:29 OK 019-app-painel-financeiro -> id 18240146833323948
+2026-12-12 16:00:31 publicando 018-real-rosto-deformado (agendado 12/12 16:00)
+2026-12-12 16:02:17 OK 018-real-rosto-deformado -> id 18049977875838715
