@@ -38,3 +38,5 @@
 2026-12-11 21:01:50 OK 112-capta-anuncio-parado-v -> id 18236638552326329
 2026-12-12 08:01:52 publicando 016-filme-torre-em-obra (agendado 12/12 08:00)
 2026-12-12 08:03:13 OK 016-filme-torre-em-obra -> id 18125760059076298
+2026-12-12 10:00:41 publicando 093-prompt-digitando (agendado 12/12 10:00)
+2026-12-12 10:01:58 OK 093-prompt-digitando -> id 17994892233064483
