@@ -34,3 +34,5 @@
 2026-12-11 16:02:54 OK 062-capta-aceita-corretor -> id 17959326621032765
 2026-12-11 19:00:49 publicando 060-filme-torre-drone-obra (agendado 11/12 19:00)
 2026-12-11 19:02:07 OK 060-filme-torre-drone-obra -> id 18105611579682896
+2026-12-11 21:00:16 publicando 112-capta-anuncio-parado-v (agendado 11/12 21:00)
+2026-12-11 21:01:50 OK 112-capta-anuncio-parado-v -> id 18236638552326329
