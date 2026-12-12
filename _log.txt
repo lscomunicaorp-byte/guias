@@ -36,3 +36,5 @@
 2026-12-11 19:02:07 OK 060-filme-torre-drone-obra -> id 18105611579682896
 2026-12-11 21:00:16 publicando 112-capta-anuncio-parado-v (agendado 11/12 21:00)
 2026-12-11 21:01:50 OK 112-capta-anuncio-parado-v -> id 18236638552326329
+2026-12-12 08:01:52 publicando 016-filme-torre-em-obra (agendado 12/12 08:00)
+2026-12-12 08:03:13 OK 016-filme-torre-em-obra -> id 18125760059076298
