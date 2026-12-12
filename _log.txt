@@ -40,3 +40,5 @@
 2026-12-12 08:03:13 OK 016-filme-torre-em-obra -> id 18125760059076298
 2026-12-12 10:00:41 publicando 093-prompt-digitando (agendado 12/12 10:00)
 2026-12-12 10:01:58 OK 093-prompt-digitando -> id 17994892233064483
+2026-12-12 11:02:14 publicando 063-quero-3-perguntas-call (agendado 12/12 11:00)
+2026-12-12 11:03:37 OK 063-quero-3-perguntas-call -> id 18112162214213993
