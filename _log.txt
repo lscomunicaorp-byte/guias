@@ -50,3 +50,5 @@
 2026-12-12 17:33:54 OK 094-real-mao-placa -> id 18458450818123788
 2026-12-12 19:01:36 publicando 020-prompt-10-prompts-parte1 (agendado 12/12 19:00)
 2026-12-12 19:03:27 OK 020-prompt-10-prompts-parte1 -> id 18107063969530306
+2026-12-12 21:00:55 publicando 113-espelho-ganho-corretor-v (agendado 12/12 21:00)
+2026-12-12 21:02:15 OK 113-espelho-ganho-corretor-v -> id 18156862198526137
