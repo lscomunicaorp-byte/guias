@@ -58,3 +58,5 @@
 2026-12-13 11:03:09 OK 021-real-render-quadro-cena -> id 18117536542894972
 2026-12-13 13:01:06 publicando 022-quero-como-funciona-call (agendado 13/12 13:00)
 2026-12-13 13:02:33 OK 022-quero-como-funciona-call -> id 18128783390293529
+2026-12-13 16:00:02 publicando 114-anuncio-lead-madrugada-v (agendado 13/12 16:00)
+2026-12-13 16:01:22 OK 114-anuncio-lead-madrugada-v -> id 18185521948434145
