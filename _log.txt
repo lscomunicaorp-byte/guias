@@ -52,3 +52,5 @@
 2026-12-12 19:03:27 OK 020-prompt-10-prompts-parte1 -> id 18107063969530306
 2026-12-12 21:00:55 publicando 113-espelho-ganho-corretor-v (agendado 12/12 21:00)
 2026-12-12 21:02:15 OK 113-espelho-ganho-corretor-v -> id 18156862198526137
+2026-12-13 10:02:42 publicando 095-espelho-loteamento-3d (agendado 13/12 10:00)
+2026-12-13 10:04:00 OK 095-espelho-loteamento-3d -> id 17917848153474107
