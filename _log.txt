@@ -60,3 +60,5 @@
 2026-12-13 13:02:33 OK 022-quero-como-funciona-call -> id 18128783390293529
 2026-12-13 16:00:02 publicando 114-anuncio-lead-madrugada-v (agendado 13/12 16:00)
 2026-12-13 16:01:22 OK 114-anuncio-lead-madrugada-v -> id 18185521948434145
+2026-12-13 19:02:15 publicando 065-real-antes-depois-cabanas (agendado 13/12 19:00)
+2026-12-13 19:04:10 OK 065-real-antes-depois-cabanas -> id 17907225261371269
