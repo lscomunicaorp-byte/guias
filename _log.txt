@@ -72,3 +72,5 @@
 2026-12-14 11:02:14 OK 023-filme-antes-depois-piscina -> id 17992266120082374
 2026-12-14 13:02:44 publicando 116-anuncio-form-ou-whatsapp-v (agendado 14/12 13:00)
 2026-12-14 13:04:34 OK 116-anuncio-form-ou-whatsapp-v -> id 18122253152466108
+2026-12-14 16:02:17 publicando 025-espelho-vendeu-atualiza (agendado 14/12 16:00)
+2026-12-14 16:03:35 OK 025-espelho-vendeu-atualiza -> id 18504494203109438
