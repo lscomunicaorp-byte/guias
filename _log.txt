@@ -68,3 +68,5 @@
 2026-12-14 08:04:11 OK 115-capta-3-mensagens-v -> id 18122007641593276
 2026-12-14 10:01:40 publicando 096-quero-call-20min (agendado 14/12 10:00)
 2026-12-14 10:02:58 OK 096-quero-call-20min -> id 18138052562502557
+2026-12-14 11:00:50 publicando 023-filme-antes-depois-piscina (agendado 14/12 11:00)
+2026-12-14 11:02:14 OK 023-filme-antes-depois-piscina -> id 17992266120082374
