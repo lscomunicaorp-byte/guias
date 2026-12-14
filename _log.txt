@@ -74,3 +74,5 @@
 2026-12-14 13:04:34 OK 116-anuncio-form-ou-whatsapp-v -> id 18122253152466108
 2026-12-14 16:02:17 publicando 025-espelho-vendeu-atualiza (agendado 14/12 16:00)
 2026-12-14 16:03:35 OK 025-espelho-vendeu-atualiza -> id 18504494203109438
+2026-12-14 17:31:27 publicando 097-capta-mapa-3d (agendado 14/12 17:30)
+2026-12-14 17:33:03 OK 097-capta-mapa-3d -> id 17873413617661961
