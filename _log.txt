@@ -62,3 +62,5 @@
 2026-12-13 16:01:22 OK 114-anuncio-lead-madrugada-v -> id 18185521948434145
 2026-12-13 19:02:15 publicando 065-real-antes-depois-cabanas (agendado 13/12 19:00)
 2026-12-13 19:04:10 OK 065-real-antes-depois-cabanas -> id 17907225261371269
+2026-12-13 21:01:33 publicando 067-app-app-da-captacao (agendado 13/12 21:00)
+2026-12-13 21:03:00 OK 067-app-app-da-captacao -> id 18093909920310782
