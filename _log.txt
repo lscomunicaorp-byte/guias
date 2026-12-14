@@ -64,3 +64,5 @@
 2026-12-13 19:04:10 OK 065-real-antes-depois-cabanas -> id 17907225261371269
 2026-12-13 21:01:33 publicando 067-app-app-da-captacao (agendado 13/12 21:00)
 2026-12-13 21:03:00 OK 067-app-app-da-captacao -> id 18093909920310782
+2026-12-14 08:02:53 publicando 115-capta-3-mensagens-v (agendado 14/12 08:00)
+2026-12-14 08:04:11 OK 115-capta-3-mensagens-v -> id 18122007641593276
