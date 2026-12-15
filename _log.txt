@@ -234,3 +234,5 @@
 2026-12-15 15:24:55 OK 029-prompt-ruim-x-bom -> id 17959563117317253
 2026-12-15 16:01:08 publicando 070-filme-antes-depois-aerea (agendado 15/12 16:00)
 2026-12-15 16:02:29 OK 070-filme-antes-depois-aerea -> id 18137665504802642
+2026-12-15 19:00:04 publicando 071-capta-mapa (agendado 15/12 19:00)
+2026-12-15 19:01:23 OK 071-capta-mapa -> id 18162297196578391
