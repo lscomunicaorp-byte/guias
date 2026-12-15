@@ -232,3 +232,5 @@
 2026-12-15 15:20:15 OK 117-voz-4-usos-v -> id 17992183017085634
 2026-12-15 15:23:19 publicando 029-prompt-ruim-x-bom (agendado 15/12 13:00)
 2026-12-15 15:24:55 OK 029-prompt-ruim-x-bom -> id 17959563117317253
+2026-12-15 16:01:08 publicando 070-filme-antes-depois-aerea (agendado 15/12 16:00)
+2026-12-15 16:02:29 OK 070-filme-antes-depois-aerea -> id 18137665504802642
