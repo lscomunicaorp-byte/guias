@@ -82,3 +82,5 @@
 2026-12-14 21:03:54 OK 027-voz-de-marca -> id 18050748728832442
 2026-12-15 08:00:53 publicando 028-app-painel-quanto-sobra (agendado 15/12 08:00)
 2026-12-15 08:02:46 OK 028-app-painel-quanto-sobra -> id 18022391495745016
+2026-12-15 10:00:53 publicando 098-app-painel-sobra (agendado 15/12 10:00)
+2026-12-15 10:02:15 OK 098-app-painel-sobra -> id 18052654481827398
