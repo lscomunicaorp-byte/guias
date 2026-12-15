@@ -84,3 +84,5 @@
 2026-12-15 08:02:46 OK 028-app-painel-quanto-sobra -> id 18022391495745016
 2026-12-15 10:00:53 publicando 098-app-painel-sobra (agendado 15/12 10:00)
 2026-12-15 10:02:15 OK 098-app-painel-sobra -> id 18052654481827398
+2026-12-15 11:02:29 publicando 117-voz-4-usos-v (agendado 15/12 11:00)
+2026-12-15 11:03:18 ERRO: Mídia 17937750531182466 falhou: ERROR
