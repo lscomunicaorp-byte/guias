@@ -80,3 +80,5 @@
 2026-12-14 19:01:50 OK 068-filme-golden-hour -> id 17936439060162748
 2026-12-14 21:02:13 publicando 027-voz-de-marca (agendado 14/12 21:00)
 2026-12-14 21:03:54 OK 027-voz-de-marca -> id 18050748728832442
+2026-12-15 08:00:53 publicando 028-app-painel-quanto-sobra (agendado 15/12 08:00)
+2026-12-15 08:02:46 OK 028-app-painel-quanto-sobra -> id 18022391495745016
