@@ -242,3 +242,5 @@
 2026-12-16 08:02:16 OK 030-filme-studio-30m2 -> id 17950208247086205
 2026-12-16 10:00:05 publicando 099-filme-etapas (agendado 16/12 10:00)
 2026-12-16 10:01:22 OK 099-filme-etapas -> id 18124024063767157
+2026-12-16 11:01:35 publicando 031-app-checklist-automatizar (agendado 16/12 11:00)
+2026-12-16 11:03:14 OK 031-app-checklist-automatizar -> id 17999821238842326
