@@ -236,3 +236,5 @@
 2026-12-15 16:02:29 OK 070-filme-antes-depois-aerea -> id 18137665504802642
 2026-12-15 19:00:04 publicando 071-capta-mapa (agendado 15/12 19:00)
 2026-12-15 19:01:23 OK 071-capta-mapa -> id 18162297196578391
+2026-12-15 21:02:14 publicando 118-prompt-pessoas-acao-v (agendado 15/12 21:00)
+2026-12-15 21:03:56 OK 118-prompt-pessoas-acao-v -> id 18042993713896448
