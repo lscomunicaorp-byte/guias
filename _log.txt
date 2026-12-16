@@ -244,3 +244,5 @@
 2026-12-16 10:01:22 OK 099-filme-etapas -> id 18124024063767157
 2026-12-16 11:01:35 publicando 031-app-checklist-automatizar (agendado 16/12 11:00)
 2026-12-16 11:03:14 OK 031-app-checklist-automatizar -> id 17999821238842326
+2026-12-16 13:00:38 publicando 073-real-checklist-10 (agendado 16/12 13:00)
+2026-12-16 13:02:04 OK 073-real-checklist-10 -> id 18122223244815092
