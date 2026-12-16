@@ -240,3 +240,5 @@
 2026-12-15 21:03:56 OK 118-prompt-pessoas-acao-v -> id 18042993713896448
 2026-12-16 08:00:35 publicando 030-filme-studio-30m2 (agendado 16/12 08:00)
 2026-12-16 08:02:16 OK 030-filme-studio-30m2 -> id 17950208247086205
+2026-12-16 10:00:05 publicando 099-filme-etapas (agendado 16/12 10:00)
+2026-12-16 10:01:22 OK 099-filme-etapas -> id 18124024063767157
