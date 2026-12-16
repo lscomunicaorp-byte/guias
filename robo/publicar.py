@@ -68,12 +68,12 @@ def publicar(pasta: Path):
         filhos = [chamar("POST", f"{USER}/media", image_url=u, is_carousel_item="true")["id"] for u in urls]
         for f in filhos:
             esperar(f)
-        cid = chamar("POST", f"{USER}/media", media_type="CAROUSEL", children=",".join(filhos), caption=legenda)["id"]
+        cid = chamar("POST", f"{USER}/media", media_type="CAROUSEL", children=",".join(filhos), caption=legenda, is_ai_generated="true")["id"]
     elif tipo == "reels":
-        cid = chamar("POST", f"{USER}/media", media_type="REELS", video_url=urls[0], caption=legenda,
+        cid = chamar("POST", f"{USER}/media", media_type="REELS", video_url=urls[0], caption=legenda, is_ai_generated="true",
                      **({"cover_url": f"{BASE}/{pasta.name}/{meta['capa']}"} if meta.get("capa") else {}))["id"]
     else:
-        cid = chamar("POST", f"{USER}/media", image_url=urls[0], caption=legenda)["id"]
+        cid = chamar("POST", f"{USER}/media", image_url=urls[0], caption=legenda, is_ai_generated="true")["id"]
     esperar(cid)
     post = chamar("POST", f"{USER}/media_publish", creation_id=cid)
     meta["publicado_id"] = post["id"]
