@@ -250,3 +250,5 @@
 2026-12-16 16:01:45 OK 035-anuncio-criativo-filtra -> id 17984954640134620
 2026-12-16 17:32:08 publicando 100-anuncio-relatorio (agendado 16/12 17:30)
 2026-12-16 17:34:17 OK 100-anuncio-relatorio -> id 18092859653320004
+2026-12-16 19:01:39 publicando 119-capta-dono-ou-corretor-v (agendado 16/12 19:00)
+2026-12-16 19:04:39 OK 119-capta-dono-ou-corretor-v -> id 18120045497119957
