@@ -264,3 +264,5 @@
 2026-12-17 13:05:40 OK 075-capta-robo-13h30 -> id 18171984298424285
 2026-12-17 16:00:15 publicando 036-prompt-10-camera-parte2 (agendado 17/12 16:00)
 2026-12-17 16:01:57 OK 036-prompt-10-camera-parte2 -> id 18113851061525532
+2026-12-17 19:00:32 publicando 076-quero-depois-da-call (agendado 17/12 19:00)
+2026-12-17 19:02:16 OK 076-quero-depois-da-call -> id 18137791819743955
