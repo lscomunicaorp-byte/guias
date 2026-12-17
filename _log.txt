@@ -252,3 +252,5 @@
 2026-12-16 17:34:17 OK 100-anuncio-relatorio -> id 18092859653320004
 2026-12-16 19:01:39 publicando 119-capta-dono-ou-corretor-v (agendado 16/12 19:00)
 2026-12-16 19:04:39 OK 119-capta-dono-ou-corretor-v -> id 18120045497119957
+2026-12-16 21:02:49 publicando 032-real-placas-sem-texto (agendado 16/12 21:00)
+2026-12-16 21:05:11 OK 032-real-placas-sem-texto -> id 17979104247238394
