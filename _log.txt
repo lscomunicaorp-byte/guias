@@ -258,3 +258,5 @@
 2026-12-17 08:03:36 OK 120-filme-onde-trabalha-v -> id 18121944577820161
 2026-12-17 10:00:59 publicando 101-espelho-planilha-vira-3d (agendado 17/12 10:00)
 2026-12-17 10:02:17 OK 101-espelho-planilha-vira-3d -> id 18127980443069139
+2026-12-17 11:02:30 publicando 121-espelho-no-stand-v (agendado 17/12 11:00)
+2026-12-17 11:04:45 OK 121-espelho-no-stand-v -> id 18031829042704702
