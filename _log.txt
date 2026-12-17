@@ -256,3 +256,5 @@
 2026-12-16 21:05:11 OK 032-real-placas-sem-texto -> id 17979104247238394
 2026-12-17 08:02:17 publicando 120-filme-onde-trabalha-v (agendado 17/12 08:00)
 2026-12-17 08:03:36 OK 120-filme-onde-trabalha-v -> id 18121944577820161
+2026-12-17 10:00:59 publicando 101-espelho-planilha-vira-3d (agendado 17/12 10:00)
+2026-12-17 10:02:17 OK 101-espelho-planilha-vira-3d -> id 18127980443069139
