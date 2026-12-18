@@ -270,3 +270,5 @@
 2026-12-17 21:04:26 OK 037-voz-certa-cada-video -> id 18140248315741346
 2026-12-18 08:02:03 publicando 122-anuncio-3-criativos-v (agendado 18/12 08:00)
 2026-12-18 08:03:41 OK 122-anuncio-3-criativos-v -> id 18163802446523409
+2026-12-18 10:01:08 publicando 102-real-golden-hour (agendado 18/12 10:00)
+2026-12-18 10:03:13 OK 102-real-golden-hour -> id 18452191813199282
