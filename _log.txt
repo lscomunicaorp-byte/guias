@@ -274,3 +274,5 @@
 2026-12-18 10:03:13 OK 102-real-golden-hour -> id 18452191813199282
 2026-12-18 11:00:30 publicando 123-espelho-5-coisas-v (agendado 18/12 11:00)
 2026-12-18 11:02:03 OK 123-espelho-5-coisas-v -> id 18432113692157034
+2026-12-18 13:00:26 publicando 039-filme-antes-depois-noite (agendado 18/12 13:00)
+2026-12-18 13:02:08 OK 039-filme-antes-depois-noite -> id 17916470127474488
