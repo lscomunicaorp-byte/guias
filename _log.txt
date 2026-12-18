@@ -278,3 +278,5 @@
 2026-12-18 13:02:08 OK 039-filme-antes-depois-noite -> id 17916470127474488
 2026-12-18 16:00:02 publicando 078-app-painel-4-numeros (agendado 18/12 16:00)
 2026-12-18 16:01:40 OK 078-app-painel-4-numeros -> id 18174567469416916
+2026-12-18 17:33:03 publicando 103-voz-obra-narrada (agendado 18/12 17:30)
+2026-12-18 17:34:38 OK 103-voz-obra-narrada -> id 18129266243316801
