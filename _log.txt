@@ -290,3 +290,5 @@
 2026-12-19 10:04:29 OK 104-prompt-camera-3d -> id 18140975362564677
 2026-12-19 11:00:01 publicando 080-filme-academia (agendado 19/12 11:00)
 2026-12-19 11:01:36 OK 080-filme-academia -> id 18135508696843996
+2026-12-19 13:02:02 publicando 081-voz-roteiro-narracao (agendado 19/12 13:00)
+2026-12-19 13:03:46 OK 081-voz-roteiro-narracao -> id 18110193908631967
