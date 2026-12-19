@@ -286,3 +286,5 @@
 2026-12-18 21:02:13 OK 042-capta-mapa-do-dia -> id 18128349883996923
 2026-12-19 08:00:56 publicando 125-app-5-tarefas-v (agendado 19/12 08:00)
 2026-12-19 08:02:31 OK 125-app-5-tarefas-v -> id 18024505253739125
+2026-12-19 10:02:59 publicando 104-prompt-camera-3d (agendado 19/12 10:00)
+2026-12-19 10:04:29 OK 104-prompt-camera-3d -> id 18140975362564677
