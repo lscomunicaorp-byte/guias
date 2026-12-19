@@ -284,3 +284,5 @@
 2026-12-18 19:03:42 OK 124-real-luz-de-plastico-v -> id 17931761727449281
 2026-12-18 21:00:01 publicando 042-capta-mapa-do-dia (agendado 18/12 21:00)
 2026-12-18 21:02:13 OK 042-capta-mapa-do-dia -> id 18128349883996923
+2026-12-19 08:00:56 publicando 125-app-5-tarefas-v (agendado 19/12 08:00)
+2026-12-19 08:02:31 OK 125-app-5-tarefas-v -> id 18024505253739125
