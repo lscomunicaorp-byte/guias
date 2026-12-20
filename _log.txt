@@ -302,3 +302,5 @@
 2026-12-20 10:03:18 OK 105-capta-antes-de-acordar -> id 18121659125115365
 2026-12-20 11:00:32 publicando 082-capta-lgpd (agendado 20/12 11:00)
 2026-12-20 11:02:09 OK 082-capta-lgpd -> id 17929622571445258
+2026-12-20 13:02:38 publicando 046-quero-retrospectiva-2026 (agendado 20/12 13:00)
+2026-12-20 13:04:50 OK 046-quero-retrospectiva-2026 -> id 17893760733624821
