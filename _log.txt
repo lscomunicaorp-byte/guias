@@ -298,3 +298,5 @@
 2026-12-19 19:03:12 OK 044-voz-texto-a-narracao -> id 18113858969263490
 2026-12-19 21:00:43 publicando 079-filme-vertical-horizontal (agendado 19/12 21:00)
 2026-12-19 21:02:13 OK 079-filme-vertical-horizontal -> id 18043125911652059
+2026-12-20 10:01:42 publicando 105-capta-antes-de-acordar (agendado 20/12 10:00)
+2026-12-20 10:03:18 OK 105-capta-antes-de-acordar -> id 18121659125115365
