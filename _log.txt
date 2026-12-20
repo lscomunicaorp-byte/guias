@@ -304,3 +304,5 @@
 2026-12-20 11:02:09 OK 082-capta-lgpd -> id 17929622571445258
 2026-12-20 13:02:38 publicando 046-quero-retrospectiva-2026 (agendado 20/12 13:00)
 2026-12-20 13:04:50 OK 046-quero-retrospectiva-2026 -> id 17893760733624821
+2026-12-20 16:00:24 publicando 126-prompt-vocabulario-camera-v (agendado 20/12 16:00)
+2026-12-20 16:01:43 OK 126-prompt-vocabulario-camera-v -> id 18121343921120483
