@@ -322,3 +322,5 @@
 2026-12-21 13:04:06 OK 050-filme-melhores-momentos -> id 17922700269495743
 2026-12-21 16:03:00 publicando 086-real-o-que-aprendi (agendado 21/12 16:00)
 2026-12-21 16:04:57 OK 086-real-o-que-aprendi -> id 18229181596341043
+2026-12-21 19:02:35 publicando 048-espelho-3d-20s (agendado 21/12 19:00)
+2026-12-21 19:04:44 OK 048-espelho-3d-20s -> id 18157819534703330
