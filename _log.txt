@@ -320,3 +320,5 @@
 2026-12-21 11:04:49 OK 085-espelho-loteamento -> id 18112933658344713
 2026-12-21 13:02:20 publicando 050-filme-melhores-momentos (agendado 21/12 13:00)
 2026-12-21 13:04:06 OK 050-filme-melhores-momentos -> id 17922700269495743
+2026-12-21 16:03:00 publicando 086-real-o-que-aprendi (agendado 21/12 16:00)
+2026-12-21 16:04:57 OK 086-real-o-que-aprendi -> id 18229181596341043
