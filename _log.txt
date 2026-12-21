@@ -310,3 +310,5 @@
 2026-12-20 17:33:43 OK 106-filme-wireframe-ao-filme -> id 18410298337204415
 2026-12-20 19:01:02 publicando 127-filme-roteiro-do-zero-v (agendado 20/12 19:00)
 2026-12-20 19:02:07 OK 127-filme-roteiro-do-zero-v -> id 18129124609899031
+2026-12-20 21:02:29 publicando 084-quero-por-que-comecei (agendado 20/12 21:00)
+2026-12-20 21:03:38 OK 084-quero-por-que-comecei -> id 18506990869107327
