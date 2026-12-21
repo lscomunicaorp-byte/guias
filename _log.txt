@@ -314,3 +314,5 @@
 2026-12-20 21:03:38 OK 084-quero-por-que-comecei -> id 18506990869107327
 2026-12-21 08:02:01 publicando 083-prompt-noite (agendado 21/12 08:00)
 2026-12-21 08:03:32 OK 083-prompt-noite -> id 18151104997605721
+2026-12-21 10:01:01 publicando 107-quero-30-segundos (agendado 21/12 10:00)
+2026-12-21 10:02:37 OK 107-quero-30-segundos -> id 18089688215562833
